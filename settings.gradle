@@ -16,4 +16,4 @@ rootProject.name = "HRM Attend"
 
 
 include ':app', ':opencv'
-project(':opencv').projectDir = new File('opencv-android-sdk/sdk')
+project(':opencv').projectDir = new File('OpenCV-android-sdk/sdk')
